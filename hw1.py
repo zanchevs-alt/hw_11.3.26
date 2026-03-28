@@ -1,16 +1,47 @@
-# This is a sample Python script.
-
-# Press Shift+F10 to execute it or replace it with your code.
-# Press Double Shift to search everywhere for classes, files, tool windows, actions, and settings.
+"""
+Question 2 – Statistics Function
 
 
-def print_hi(name):
-    # Use a breakpoint in the code line below to debug your script.
-    print(f'Hi, {name}')  # Press Ctrl+F8 to toggle the breakpoint.
+Create a function called:
 
+get_statistics
+The function receives a list of numbers and returns a dictionary with the following statistics:
 
-# Press the green button in the gutter to run the script.
-if __name__ == '__main__':
-    print_hi('PyCharm')
+sum
+average
+minimum
+maximum
+length of the list
+Function structure:
 
-# See PyCharm help at https://www.jetbrains.com/help/pycharm/
+def get_statistics(numbers):
+    pass
+Demo code:
+
+nums = [4, 8, 2, 10, 6]
+
+result = get_statistics(nums)
+
+print(result)
+Possible output:
+
+{
+    'sum': 30,
+    'avg': 6.0,
+    'min': 2,
+    'max': 10,
+    'length': 5
+}
+"""
+
+def get_statistics(numbers):
+    return {'sum': sum(numbers),
+            'avg': sum(numbers) / len(numbers),
+            'min': min(numbers),
+            'max': max(numbers),
+            'length': len(numbers)}
+
+nums = [4, 8, 2, 10, 6]
+result = get_statistics(nums)
+for key, value in result.items():
+    print(f"{key}: {value}")
